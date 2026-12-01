@@ -8,19 +8,19 @@ const input = await Bun.file(new URL("./input.txt", import.meta.url))
   .then((data) =>
     data
       .split("\n")
-      .filter(Boolean) // Filter out empty values
+      .filter(Boolean)
       .map((id) => Number(id)),
   );
 
 function partOne() {
-  const values = new Map<number, number>();
+  const countMap = new Map<number, number>();
 
   for (const id of input) {
-    let val = (values.get(id) ?? 0) + 1;
-    values.set(id, val);
+    const count = (countMap.get(id) ?? 0) + 1;
+    countMap.set(id, count);
   }
 
-  const result = [...values]
+  const result = [...countMap]
     .toSorted((a, b) => b[1] - a[1])
     .slice(0, 3)
     .reduce((prev, curr) => prev * curr[0], 1);
@@ -29,14 +29,14 @@ function partOne() {
 }
 
 function partTwo() {
-  const values = new Map<number, number>();
+  const countMap = new Map<number, number>();
 
   for (const id of input) {
-    let val = (values.get(id) ?? 0) + 1;
-    values.set(id, val);
+    const count = (countMap.get(id) ?? 0) + 1;
+    countMap.set(id, count);
   }
 
-  const result = [...values]
+  const result = [...countMap]
     .toSorted((a, b) => a[1] - b[1])
     .slice(0, 3)
     .reduce((prev, curr) => prev * curr[0], 1);
