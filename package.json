@@ -1,14 +1,14 @@
 {
-	"name": "advent-of-code",
-	"module": "index.ts",
-	"type": "module",
-	"scripts": {
-		"aoc": "bun run index.ts"
-	},
-	"devDependencies": {
-		"@types/bun": "latest"
-	},
-	"peerDependencies": {
-		"typescript": "^5.0.0"
-	}
+  "name": "advent-of-code",
+  "module": "index.ts",
+  "type": "module",
+  "scripts": {
+    "aoc": "bun run index.ts"
+  },
+  "devDependencies": {
+    "@types/bun": "^1.4.5"
+  },
+  "peerDependencies": {
+    "typescript": "^7.0.2"
+  }
 }
