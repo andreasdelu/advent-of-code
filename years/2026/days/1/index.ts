@@ -46,7 +46,7 @@ function partTwo() {
 
 async function main() {
   execute(1, 1, partOne);
-  execute(1, 1, partTwo);
+  execute(1, 2, partTwo);
 }
 
 main();
