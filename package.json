@@ -3,7 +3,8 @@
   "module": "index.ts",
   "type": "module",
   "scripts": {
-    "aoc": "bun run index.ts"
+    "aoc": "bun run index.ts",
+    "aoc:hot": "bun run --hot index.ts"
   },
   "devDependencies": {
     "@types/bun": "^1.4.5"
